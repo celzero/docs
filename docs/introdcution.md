@@ -1,7 +1,7 @@
 ---
 id: introduction
-title: Rethink DNS + Firewall
-sidebar_label: Welcome
+title: Redrive DNS + Cortafuegos
+sidebar_label: Bienvenido
 slug: /
 ---
 
